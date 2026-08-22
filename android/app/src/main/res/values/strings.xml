@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Clubly</string>
+    <string name="title_activity_main">Clubly</string>
+    <string name="package_name">ec.edu.espol.clubly</string>
+    <string name="custom_url_scheme">ec.edu.espol.clubly</string>
+</resources>
