@@ -1,0 +1,254 @@
+[
+  {
+    "id": 1,
+    "nombre": "CIAP",
+    "categoria": "Tecnología",
+    "descripcion": "Promovemos el aprendizaje e investigación en inteligencia artificial y análisis de datos, ofreciendo talleres, conferencias y proyectos colaborativos para desarrollar habilidades aplicables en el entorno empresarial.",
+    "contacto": "ciap@espol.edu.ec",
+    "logo": "ciap.png",
+    "miembros": 184
+  },
+  {
+    "id": 2,
+    "nombre": "TAWS",
+    "categoria": "Tecnología",
+    "descripcion": "Buscamos contribuir a la formación integral de jóvenes investigadores precursores en el desarrollo de tecnologías de la información.",
+    "contacto": "taws@espol.edu.ec",
+    "logo": "taws.png",
+    "miembros": 132
+  },
+  {
+    "id": 3,
+    "nombre": "NIOT",
+    "categoria": "Tecnología",
+    "descripcion": "Fomentamos la investigación, innovación y desarrollo tecnológico en TI, comunicaciones e IoT, impulsando la participación en programas educativos y concursos.",
+    "contacto": "niot@espol.edu.ec",
+    "logo": "niot.png",
+    "miembros": 97
+  },
+  {
+    "id": 4,
+    "nombre": "KOKOA",
+    "categoria": "Tecnología",
+    "descripcion": "Investigadores y estudiantes interesados en promover el uso y distribución del Software Libre, con la convicción de que el software debe ser un recurso accesible para todos.",
+    "contacto": "kokoa@espol.edu.ec",
+    "logo": "kokoa.png",
+    "miembros": 76
+  },
+  {
+    "id": 5,
+    "nombre": "PHYCOM",
+    "categoria": "Tecnología",
+    "descripcion": "Impulsa el aprendizaje de electrónica, programación y robótica con proyectos creativos, inclusivos e interdisciplinarios, combinando ciencia, arte y resolución de problemas.",
+    "contacto": "phycom@espol.edu.ec",
+    "logo": "phycom.png",
+    "miembros": 88
+  },
+  {
+    "id": 6,
+    "nombre": "IEEE ESPOL Student Branch",
+    "categoria": "Tecnología",
+    "descripcion": "Organización sin fines de lucro que fomenta y promueve la investigación, desarrollando el interés de los futuros ingenieros en la consecución de avances tecnológicos.",
+    "contacto": "ieee@espol.edu.ec",
+    "logo": "ieee.png",
+    "miembros": 246
+  },
+  {
+    "id": 7,
+    "nombre": "AEFIEC",
+    "categoria": "Tecnología",
+    "descripcion": "La Asociación Estudiantil de la FIEC promueve actividades culturales, deportivas y profesionales en pro de los estudiantes de las diferentes carreras.",
+    "contacto": "aefiec@espol.edu.ec",
+    "logo": "aefiec.png",
+    "miembros": 312
+  },
+  {
+    "id": 8,
+    "nombre": "Célula Estudiantil Microsoft",
+    "categoria": "Tecnología",
+    "descripcion": "Fomentamos el estudio e investigación en tecnologías como ingeniería de software, robótica e interacción humano-máquina, para generar soluciones con impacto técnico, ambiental y social.",
+    "contacto": "celula@espol.edu.ec",
+    "logo": "celula.png",
+    "miembros": 121
+  },
+  {
+    "id": 9,
+    "nombre": "ROBOTA",
+    "categoria": "Tecnología",
+    "descripcion": "Club de Robótica de ESPOL. Construcción de robots, talleres de Arduino y competencias nacionales.",
+    "contacto": "robota@espol.edu.ec",
+    "logo": "robota.jpg",
+    "miembros": 158
+  },
+  {
+    "id": 10,
+    "nombre": "GISSC",
+    "categoria": "Ciencias",
+    "descripcion": "Proporciona nexos entre los miembros del club e investigadores para involucrarse en actividades multidisciplinares con el uso de los Sistemas de Información Geográfica (GIS) y teledetección a nivel regional.",
+    "contacto": "gissc@espol.edu.ec",
+    "logo": "gissc.png",
+    "miembros": 54
+  },
+  {
+    "id": 11,
+    "nombre": "IFT ESPOL",
+    "categoria": "Ciencias",
+    "descripcion": "Capítulo estudiantil que representa a la institución internacional más importante de ingeniería en alimentos, contribuyendo al perfil profesional desde los inicios de la carrera.",
+    "contacto": "ift@espol.edu.ec",
+    "logo": "ift.png",
+    "miembros": 91
+  },
+  {
+    "id": 12,
+    "nombre": "AAPG",
+    "categoria": "Ciencias",
+    "descripcion": "Proporciona a sus miembros habilidades valiosas para su vida profesional mediante conferencias, cursos y actividades con información actualizada sobre la ciencia de la geología del petróleo.",
+    "contacto": "aapg@espol.edu.ec",
+    "logo": "aapg.jpg",
+    "miembros": 63
+  },
+  {
+    "id": 13,
+    "nombre": "CIMAT",
+    "categoria": "Ciencias",
+    "descripcion": "Club de Ciencias e Ingeniería en Materiales. Investigación, visitas técnicas y charlas del área de materiales.",
+    "contacto": "cimat@espol.edu.ec",
+    "logo": "cimat.jpg",
+    "miembros": 47
+  },
+  {
+    "id": 14,
+    "nombre": "IISE ESPOL",
+    "categoria": "Ingeniería",
+    "descripcion": "Capítulo estudiantil del Institute of Industrial Engineers, dedicado a la difusión de los conocimientos y aplicaciones de la Ingeniería Industrial.",
+    "contacto": "iise@espol.edu.ec",
+    "logo": "iise.png",
+    "miembros": 176
+  },
+  {
+    "id": 15,
+    "nombre": "ASME ESPOL",
+    "categoria": "Ingeniería",
+    "descripcion": "Sociedad sin fines de lucro que busca servir a los futuros ingenieros en su formación académica, mediante la organización de cursos, charlas, capacitaciones y demás actividades que permitan obtener un crecimiento profesional.",
+    "contacto": "asme@espol.edu.ec",
+    "logo": "asme.png",
+    "miembros": 143
+  },
+  {
+    "id": 16,
+    "nombre": "ASCE ESPOL",
+    "categoria": "Ingeniería",
+    "descripcion": "La American Society of Civil Engineers en ESPOL fomenta la interacción entre el ámbito académico y profesional de la Ingeniería Civil a través de investigaciones, ponencias, capacitaciones y visitas técnicas.",
+    "contacto": "asce@espol.edu.ec",
+    "logo": "asce.png",
+    "miembros": 128
+  },
+  {
+    "id": 17,
+    "nombre": "Club de Mecatrónica",
+    "categoria": "Ingeniería",
+    "descripcion": "Impulsa el desarrollo de competencias en el ámbito tecnológico, particularmente en sistemas mecatrónicos, IoT, manufactura aditiva, software y aplicaciones para el control y automatización de procesos.",
+    "contacto": "mecatronica@espol.edu.ec",
+    "logo": "mecatronica.png",
+    "miembros": 105
+  },
+  {
+    "id": 18,
+    "nombre": "SPE ESPOL",
+    "categoria": "Ingeniería",
+    "descripcion": "Capítulo estudiantil de la Society of Petroleum Engineers. Charlas técnicas y visitas al sector energético.",
+    "contacto": "spe@espol.edu.ec",
+    "logo": "spe.png",
+    "miembros": 72
+  },
+  {
+    "id": 19,
+    "nombre": "SME ESPOL",
+    "categoria": "Ingeniería",
+    "descripcion": "Capítulo estudiantil SME. Actividades técnicas y networking profesional para estudiantes de ingeniería.",
+    "contacto": "sme@espol.edu.ec",
+    "logo": "sme.png",
+    "miembros": 58
+  },
+  {
+    "id": 20,
+    "nombre": "CLIP",
+    "categoria": "Negocios",
+    "descripcion": "Impulsa la carrera de Ingeniería en Logística y Transporte mediante la investigación y desarrollo de proyectos multidisciplinarios que beneficien a la sociedad y a la comunidad politécnica.",
+    "contacto": "clip@espol.edu.ec",
+    "logo": "clip.png",
+    "miembros": 84
+  },
+  {
+    "id": 21,
+    "nombre": "CADIEC",
+    "categoria": "Negocios",
+    "descripcion": "Club de Aplicación, Desarrollo e Investigaciones Económicas. Análisis económico, seminarios y publicaciones.",
+    "contacto": "cadiec@espol.edu.ec",
+    "logo": "cadiec.png",
+    "miembros": 66
+  },
+  {
+    "id": 22,
+    "nombre": "Tweening",
+    "categoria": "Arte",
+    "descripcion": "Club de ilustración, animación y guion. Sus actividades permiten a cada miembro mejorar sus habilidades estéticas y gramaticales, creando piezas originales con estilos diferentes.",
+    "contacto": "tweening@espol.edu.ec",
+    "logo": "tweening.png",
+    "miembros": 112
+  },
+  {
+    "id": 23,
+    "nombre": "BREIK",
+    "categoria": "Arte",
+    "descripcion": "Club de comunicación audiovisual. Producción de video, fotografía y proyectos multimedia.",
+    "contacto": "breik@espol.edu.ec",
+    "logo": "breik.webp",
+    "miembros": 95
+  },
+  {
+    "id": 24,
+    "nombre": "Argumentum",
+    "categoria": "Cultura",
+    "descripcion": "Crea líderes de opinión y pensamiento crítico capaces de expandir la cultura del debate y la oratoria, mediante actividades formativas y evaluativas para sus miembros.",
+    "contacto": "argumentum@espol.edu.ec",
+    "logo": "argumentum.png",
+    "miembros": 138
+  },
+  {
+    "id": 25,
+    "nombre": "FANPOL",
+    "categoria": "Cultura",
+    "descripcion": "Club cultural fundado por estudiantes de la ESPOL que convierte el interés por la cultura y las tendencias de la sociedad asiática en actividades didácticas y recreativas.",
+    "contacto": "fanpol@espol.edu.ec",
+    "logo": "fanpol.png",
+    "miembros": 203
+  },
+  {
+    "id": 26,
+    "nombre": "Acción Universitaria",
+    "categoria": "Cultura",
+    "descripcion": "Promovemos líderes jóvenes comprometidos con el cambio del mundo desde una perspectiva católica.",
+    "contacto": "accion@espol.edu.ec",
+    "logo": "accion.png",
+    "miembros": 117
+  },
+  {
+    "id": 27,
+    "nombre": "Acción Cultural Politécnica",
+    "categoria": "Cultura",
+    "descripcion": "Club cultural de la comunidad politécnica de la ESPOL.",
+    "contacto": "acp@espol.edu.ec",
+    "logo": "acp.png",
+    "miembros": 89
+  },
+  {
+    "id": 28,
+    "nombre": "Club de Arqueología",
+    "categoria": "Cultura",
+    "descripcion": "Fomenta, promueve e incentiva el conocimiento de la arqueología y la antropología desde una nueva relación entre el ser humano y la historia, contribuyendo al redescubrimiento del pasado y la identidad cultural en la región.",
+    "contacto": "arqueologia@espol.edu.ec",
+    "logo": "arqueologia.jpg",
+    "miembros": 41
+  }
+]

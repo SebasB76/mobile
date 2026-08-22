@@ -1,0 +1,13 @@
+/* For information on how to create your own theme, please refer to:
+http://ionicframework.com/docs/theming/ */
+
+/* Los logos de los clubes tienen proporciones distintas: contain evita recortarlos. */
+ion-thumbnail img {
+  object-fit: contain;
+}
+
+.logo-grande {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
